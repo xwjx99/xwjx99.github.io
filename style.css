@@ -843,3 +843,61 @@ footer {
 .citation-copy:hover {
   background: #103651;
 }
+
+/* Publication Award Highlight */
+
+.publication-award {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  width: fit-content;
+  max-width: 100%;
+
+  margin: 14px 0;
+  padding: 12px 18px;
+
+  background: linear-gradient(
+    135deg,
+    #fffbeb,
+    #fdf5e6
+  );
+
+  border: 1px solid #e8d6ad;
+  border-left: 4px solid var(--accent);
+  border-radius: 7px;
+}
+
+.publication-award > i {
+  color: #b78a4c;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.award-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.award-title {
+  color: #91651f;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.award-title i {
+  font-size: 0.7rem;
+  margin-left: 5px;
+}
+
+.award-title:hover {
+  text-decoration: underline;
+}
+
+.award-subtitle {
+  color: #967541;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
