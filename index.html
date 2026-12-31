@@ -324,10 +324,14 @@
                   Code
                 </a> -->
 
-                <a href="https://www.sciencedirect.com/science/article/pii/S0091743526002525">
-                  <i class="fa-solid fa-quote-right"></i>
-                  Cite
-                </a>
+                    <button
+                      type="button"
+                      class="cite-button"
+                      onclick="openCitation('guo2026hpv')"
+                    >
+                      <i class="fa-solid fa-quote-right"></i>
+                      Cite
+                    </button>
               </div>
             </div>
        </article>
@@ -360,10 +364,14 @@
                   Code
                 </a> -->
 
-                <a href="https://infodemiology.jmir.org/2026/1/e98319">
-                  <i class="fa-solid fa-quote-right"></i>
-                  Cite
-                </a>
+                                <button
+                    type="button"
+                    class="cite-button"
+                    onclick="openCitation('xin2026jmir')"
+                  >
+                    <i class="fa-solid fa-quote-right"></i>
+                    Cite
+                  </button>
               </div>
             </div>
 
@@ -397,10 +405,14 @@
                   Code
                 </a> -->
 
-                <a href="https://doi.org/10.1016/j.dss.2026.114750">
-                  <i class="fa-solid fa-quote-right"></i>
-                  Cite
-                </a>
+                    <button
+                      type="button"
+                      class="cite-button"
+                      onclick="openCitation('wang2026tora')"
+                    >
+                      <i class="fa-solid fa-quote-right"></i>
+                      Cite
+                    </button>    
               </div>
             </div>
 
@@ -434,10 +446,14 @@
                   Code
                 </a> -->
 
-                <a href="https://www.sciencedirect.com/sdfe/arp/export/S0898122126001859/refworks-tagged-format">
-                  <i class="fa-solid fa-quote-right"></i>
-                  Cite
-                </a>
+                  <button
+                    type="button"
+                    class="cite-button"
+                    onclick="openCitation('chen2026forecast')"
+                  >
+                    <i class="fa-solid fa-quote-right"></i>
+                    Cite
+                  </button>
               </div>
             </div>
 
@@ -472,10 +488,14 @@
                   Code
                 </a> -->
 
-                <a href="https://doi.org/10.3390/info17070656">
-                  <i class="fa-solid fa-quote-right"></i>
-                  Cite
-                </a>
+                    <button
+                      type="button"
+                      class="cite-button"
+                      onclick="openCitation('yin2026alignment')"
+                    >
+                      <i class="fa-solid fa-quote-right"></i>
+                      Cite
+                    </button>
               </div>
             </div>
 
@@ -511,10 +531,14 @@
                   Code
                 </a> -->
 
-                <a href="https://doi.org/10.24251/HICSS.2026.436">
-                  <i class="fa-solid fa-quote-right"></i>
-                  Cite
-                </a>
+                    <button
+                      type="button"
+                      class="cite-button"
+                      onclick="openCitation('wang2026survival')"
+                    >
+                      <i class="fa-solid fa-quote-right"></i>
+                      Cite
+                    </button>
               </div>
             </div>
 
@@ -543,6 +567,14 @@
                   <i class="fa-regular fa-file-pdf"></i>
                   Paper
                 </a>
+                                  <button
+                    type="button"
+                    class="cite-button"
+                    onclick="openCitation('fu2024multimd')"
+                  >
+                    <i class="fa-solid fa-quote-right"></i>
+                    Cite
+                  </button>
               </div>
             </div>
 
@@ -840,6 +872,47 @@
 
     </div>
   </footer>
+
+  <!-- Publication Citation Modal -->
+
+<dialog id="citationModal" class="citation-modal">
+
+  <div class="citation-header">
+    <h3>Cite this publication</h3>
+
+    <button
+      type="button"
+      class="citation-close"
+      onclick="closeCitation()"
+      aria-label="Close citation"
+    >
+      &times;
+    </button>
+  </div>
+
+  <div class="citation-tabs">
+    <button type="button" onclick="setCitationFormat('apa')">
+      APA 7th
+    </button>
+
+    <button type="button" onclick="setCitationFormat('bibtex')">
+      BibTeX
+    </button>
+  </div>
+
+  <pre id="citationText"></pre>
+
+  <button
+    type="button"
+    class="citation-copy"
+    id="copyCitationButton"
+    onclick="copyCitation()"
+  >
+    <i class="fa-regular fa-copy"></i>
+    Copy citation
+  </button>
+
+</dialog>
 
   <script src="script.js"></script>
 
