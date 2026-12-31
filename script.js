@@ -184,7 +184,7 @@ function formatAPAAuthors(authors) {
   }
 
   if (formatted.length === 2) {
-    return formatted.join(" & ");
+    return formatted.join(", & ");
   }
 
   return formatted.slice(0, -1).join(", ")
