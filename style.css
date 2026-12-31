@@ -847,57 +847,84 @@ footer {
 /* Publication Award Highlight */
 
 .publication-award {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
 
-  width: fit-content;
   max-width: 100%;
+  margin: 12px 0 4px;
+  padding: 10px 16px 10px 12px;
 
-  margin: 14px 0;
-  padding: 12px 18px;
+  background: #fff8e7;
 
-  background: linear-gradient(
-    135deg,
-    #fffbeb,
-    #fdf5e6
-  );
-
-  border: 1px solid #e8d6ad;
-  border-left: 4px solid var(--accent);
-  border-radius: 7px;
+  border: 1px solid #e2c78e;
+  border-left: 4px solid #b78a4c;
+  border-radius: 8px;
 }
 
 .publication-award > i {
-  color: #b78a4c;
-  font-size: 1.5rem;
-  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+  background: #f4e3b9;
+  color: #805717;
+
+  font-size: 1.15rem;
+  line-height: 1;
 }
 
-.award-details {
+.publication-award .award-details {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  min-width: 0;
   gap: 2px;
 }
 
-.award-title {
-  color: #91651f;
-  font-size: 0.9rem;
+.publication-award .award-title {
+  display: block;
+  color: #795017;
+  font-size: 0.94rem;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
 }
 
-.award-title i {
-  font-size: 0.7rem;
-  margin-left: 5px;
+.publication-award .award-title i {
+  margin-left: 4px;
+  font-size: 0.68rem;
+  vertical-align: 0.08em;
 }
 
-.award-title:hover {
+.publication-award .award-title:hover,
+.publication-award .award-title:focus-visible {
   text-decoration: underline;
 }
 
-.award-subtitle {
-  color: #967541;
+.publication-award .award-subtitle {
+  display: block;
+  color: #795b2d;
   font-size: 0.78rem;
-  font-weight: 500;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 480px) {
+  .publication-award {
+    gap: 9px;
+    padding: 9px 12px 9px 9px;
+  }
+
+  .publication-award > i {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+  }
 }
