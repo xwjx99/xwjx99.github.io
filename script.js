@@ -24,11 +24,19 @@ function toggleFeedback() {
   document.querySelector(".feedback-toggle")?.setAttribute("aria-expanded", String(open));
 }
 
-/* Publication metadata reviewed December 30, 2026.
-   Keep the existing keys so all seven HTML Cite buttons continue to work.
-   HICSS: final DOI/pagination not independently verified; use DBLP record.
+/* Keep citation keys in sync with the HTML Cite buttons.
+   HICSS-59: final DOI/pagination not independently verified; use DBLP record.
    PACIS: repository entry 2 is not a page number or a verified article number. */
 const citations = {
+  xin2027alignment: {
+    type: "inproceedings",
+    authors: ["Xin, Wangjiaxuan", "Yin, Shuhua", "Ge, Yaorong", "Chen, Shi"],
+    year: 2027,
+    title: "Document topic alignment metrics for evaluating topic models of short-text public health communications on social media",
+    venue: "Proceedings of the 60th Hawaii International Conference on System Sciences",
+    pages: "2546–2555",
+    url: "https://hdl.handle.net/10125/113959"
+  },
   guo2026hpv: {
     type: "article",
     authors: ["Guo, Yuqi", "Xin, Wangjiaxuan"],
