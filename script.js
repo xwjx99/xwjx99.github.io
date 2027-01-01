@@ -25,7 +25,6 @@ function toggleFeedback() {
 }
 
 /* Keep citation keys in sync with the HTML Cite buttons.
-   HICSS-59: final DOI/pagination not independently verified; use DBLP record.
    PACIS: repository entry 2 is not a page number or a verified article number. */
 const citations = {
   xin2027alignment: {
@@ -84,7 +83,7 @@ const citations = {
     year: 2026,
     title: "Digital voices of survival: From social media disclosures to support provisions for domestic violence victims",
     venue: "Proceedings of the 59th Hawaii International Conference on System Sciences",
-    url: "https://dblp.org/rec/conf/hicss/WangFXZC26"
+    url: "https://hdl.handle.net/10125/111833"
   },
   fu2024multimd: {
     type: "inproceedings",
