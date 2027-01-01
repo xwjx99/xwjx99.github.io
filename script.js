@@ -83,6 +83,7 @@ const citations = {
     year: 2026,
     title: "Digital voices of survival: From social media disclosures to support provisions for domestic violence victims",
     venue: "Proceedings of the 59th Hawaii International Conference on System Sciences",
+    pages: "3649–3658",
     url: "https://hdl.handle.net/10125/111833"
   },
   fu2024multimd: {
